@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HFE — Plain Table</title>
+  </head>
+  <body>
+    <main class="app" id="app">
+      <h1>Plain Table</h1>
+
+      <p class="app__hint">
+        <strong>Double-click</strong> any cell to edit it inline.
+        Inside the inline editor click/drag cells to insert refs. <kbd>Enter</kbd> commits, <kbd>Esc</kbd> cancels, <kbd>⌘</kbd>/<kbd>Ctrl</kbd>+<kbd>Enter</kbd> adds a newline.
+      </p>
+
+      <section class="grid-wrap">
+        <div id="formula-bar" class="formula-bar-host"></div>
+        <div class="grid-scroll">
+          <table class="plain-table" id="grid"></table>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

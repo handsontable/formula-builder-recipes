@@ -1,0 +1,20 @@
+{
+  "name": "ag-grid-adapter",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@hfe/core": "^0.0.1",
+    "ag-grid-community": "^36.1.0"
+  },
+  "devDependencies": {
+    "happy-dom": "^15.11.0",
+    "hyperformula": "^3.4.0",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.5"
+  }
+}

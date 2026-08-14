@@ -1,0 +1,183 @@
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#f7f8fa, #15161a);
+  --fg: light-dark(#1c1d20, #e6e6e6);
+  --muted: light-dark(#6b7280, #9ca3af);
+  --panel: light-dark(#ffffff, #1e1f22);
+  --border: light-dark(#e2e4ea, #2f3137);
+  --accent: light-dark(#0b66ff, #6aa9ff);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  overflow: hidden;
+}
+
+#app {
+  height: 100%;
+}
+
+.app {
+  height: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-height: 0;
+}
+
+.app h1 {
+  flex: 0 0 auto;
+  margin: 0;
+}
+
+.app__hint {
+  flex: 0 0 auto;
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+.app__hint kbd {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 11px;
+  padding: 1px 5px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--panel);
+  color: var(--fg);
+}
+
+.grid-wrap {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  max-width: 100%;
+  overflow: hidden;
+}
+.grid-wrap .hfe-ag-formula-bar-host {
+  flex: 0 0 auto;
+  margin-bottom: 8px;
+}
+
+.ag-grid-host {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+}
+
+.ag-grid-vue-host {
+  width: 100%;
+  height: 100%;
+}
+
+:where([class*="ag-theme-params"]) {
+  --hfe-font-family: var(--ag-cell-font-family);
+  --hfe-font-size: var(--ag-cell-font-size, var(--ag-font-size));
+  --hfe-line-height: 18px;
+  --hfe-padding-horizontal: var(--ag-cell-horizontal-padding);
+  --hfe-border-width: var(--ag-border-width);
+  --hfe-color-background: var(--ag-data-background-color, var(--ag-background-color, #1e1f22));
+  --hfe-color-foreground: var(--ag-cell-text-color, var(--ag-text-color, #e6e6e6));
+  --hfe-color-foreground-secondary: var(--ag-subtle-text-color);
+  --hfe-color-border: var(--ag-border-color);
+  --hfe-color-accent: var(--ag-accent-color);
+  --hfe-color-focus-ring: var(--ag-accent-color);
+  --hfe-editor-color-border: var(--ag-accent-color);
+  --hfe-color-error: var(--ag-invalid-color);
+  --hfe-color-caret: var(--ag-cell-text-color, var(--ag-text-color));
+  --hfe-color-highlight: var(--ag-row-hover-color);
+  --hfe-menu-background: var(
+    --ag-data-background-color,
+    var(--ag-menu-background-color, var(--ag-background-color))
+  );
+  --hfe-menu-border-radius: 4px;
+  --hfe-menu-padding-horizontal: 0;
+  --hfe-menu-padding-vertical: 10px;
+  --hfe-menu-item-border-radius: 0;
+  --hfe-menu-item-padding-horizontal: 16px;
+  --hfe-menu-item-padding-vertical: 7px;
+  --hfe-menu-separator-color: light-dark(#eceef2, #28292c);
+  --hfe-menu-kbd-row-border-width: 0;
+  --hfe-border-radius: 0;
+  --hfe-border-width-focus: var(--ag-border-width);
+  --hfe-formula-bar-border: var(--hfe-color-border);
+  --hfe-formula-bar-background: var(--hfe-color-background);
+  --hfe-formula-bar-input-focus-ring: var(--ag-range-selection-border-color);
+  --hfe-formula-bar-padding-vertical: calc(
+    (var(--ag-row-height) - var(--hfe-line-height)) /
+    2 -
+    0.5px
+  );
+  --hfe-formula-bar-padding-horizontal: calc(var(--ag-cell-horizontal-padding) - 1px);
+}
+
+.ag-cell.hfe-cell--error {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  font-family: inherit;
+}
+
+.ag-cell.ag-cell-inline-editing {
+  height: 100% !important;
+  min-height: 0 !important;
+}
+
+.hfe-ag-overlay-host {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.hfe-ag-editor-host {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.hfe-ag-editor-placeholder {
+  display: none;
+}
+
+.hfe-ag-inline-editor {
+  --hfe-line-height: 18px;
+  pointer-events: auto;
+  line-height: 0;
+  height: 100%;
+}
+.hfe-ag-inline-editor .hfe-editor {
+  min-height: 100%;
+}
+.hfe-ag-inline-editor .hfe-editor__input,
+.hfe-ag-inline-editor .hfe-overlay {
+  padding: var(--hfe-ag-pad-y, 0px) var(--hfe-padding-horizontal, 12px);
+}
+.hfe-ag-inline-editor .hfe-editor--height-capped .hfe-editor__input,
+.hfe-ag-inline-editor .hfe-editor--height-capped .hfe-overlay {
+  scrollbar-width: none;
+}
+.hfe-ag-inline-editor .hfe-editor--height-capped .hfe-editor__input::-webkit-scrollbar,
+.hfe-ag-inline-editor .hfe-editor--height-capped .hfe-overlay::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}

@@ -1,0 +1,180 @@
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#f7f8fa, #15161a);
+  --fg: light-dark(#1c1d20, #e6e6e6);
+  --muted: light-dark(#6b7280, #9ca3af);
+  --panel: light-dark(#ffffff, #1e1f22);
+  --border: light-dark(#e2e4ea, #2f3137);
+  --accent: light-dark(#0b66ff, #6aa9ff);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  position: relative;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: ui-sans-serif, system-ui, sans-serif;
+}
+
+#root {
+  height: 100%;
+}
+
+.app {
+  height: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-height: 0;
+}
+
+.app h1 {
+  flex: 0 0 auto;
+  margin: 0;
+}
+
+.app__hint {
+  flex: 0 0 auto;
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+.app__hint kbd {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 11px;
+  padding: 1px 5px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--panel);
+  color: var(--fg);
+}
+
+.grid-wrap {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  max-width: 100%;
+  overflow: hidden;
+  position: relative;
+  --demo-selection-accent: light-dark(#1a73e8, #8ab4f8);
+}
+.grid-wrap .formula-bar-host {
+  flex: 0 0 auto;
+  margin-bottom: 8px;
+}
+
+.grid-wrap .MuiDataGrid-root {
+  border-radius: 6px;
+}
+
+.grid-wrap .MuiDataGrid-cell {
+  user-select: none;
+}
+
+.grid-wrap .MuiDataGrid-cell.demo-in-range {
+  background-color: color-mix(in srgb, var(--demo-selection-accent) 12%, transparent);
+  --demo-range-edge-bottom: 0 0 transparent;
+  --demo-range-edge-left: 0 0 transparent;
+  --demo-range-edge-right: 0 0 transparent;
+  box-shadow: var(--demo-range-edge-bottom), var(--demo-range-edge-left),
+    var(--demo-range-edge-right);
+}
+
+.grid-wrap .MuiDataGrid-cell.demo-range-top {
+  border-top-color: var(--demo-selection-accent);
+}
+
+.grid-wrap .MuiDataGrid-cell.demo-range-bottom {
+  --demo-range-edge-bottom: inset 0 -1px 0 0 var(--demo-selection-accent);
+}
+
+.grid-wrap .MuiDataGrid-cell.demo-range-left {
+  --demo-range-edge-left: inset 1px 0 0 0 var(--demo-selection-accent);
+}
+
+.grid-wrap .MuiDataGrid-cell.demo-range-right {
+  --demo-range-edge-right: inset -1px 0 0 0 var(--demo-selection-accent);
+}
+
+.grid-wrap .MuiDataGrid-cell.demo-range-top.demo-range-left {
+  border-top-left-radius: var(--demo-selection-radius);
+}
+
+.grid-wrap .MuiDataGrid-cell.demo-range-top.demo-range-right {
+  border-top-right-radius: var(--demo-selection-radius);
+}
+
+.grid-wrap .MuiDataGrid-cell.demo-range-bottom.demo-range-left {
+  border-bottom-left-radius: var(--demo-selection-radius);
+}
+
+.grid-wrap .MuiDataGrid-cell.demo-range-bottom.demo-range-right {
+  border-bottom-right-radius: var(--demo-selection-radius);
+}
+
+.hfe-mui-edit-mount {
+  width: 100%;
+  height: 100%;
+  line-height: 0;
+}
+
+.MuiDataGrid-root .MuiDataGrid-cell.MuiDataGrid-cell--editing:has(.hfe-mui-edit-mount) {
+  padding: 0;
+}
+
+.MuiDataGrid-virtualScrollerContent {
+  position: relative;
+}
+
+.MuiDataGrid-cell:has(> .hfe-cell--error) {
+  position: relative;
+}
+
+.MuiDataGrid-cell .hfe-cell--error {
+  position: absolute;
+  inset: 0;
+  padding: inherit;
+  line-height: inherit;
+}
+
+.hfe-mui-theme {
+  --hfe-formula-bar-padding-vertical: calc(
+    (var(--hfe-mui-row-height) - var(--hfe-line-height) - 2 * var(--hfe-formula-bar-border-width)) /
+    2
+  );
+  --hfe-padding-vertical: calc(
+    (var(--hfe-mui-row-height) - var(--hfe-line-height)) /
+    2 -
+    var(--hfe-border-width-focus)
+  );
+}
+
+.hfe-mui-edit-overlay {
+  position: absolute;
+  z-index: 5;
+  line-height: 0;
+}
+
+.hfe-mui-edit-hidden {
+  visibility: hidden;
+}

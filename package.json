@@ -1,0 +1,22 @@
+{
+  "name": "formula-builder-recipes",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "test:e2e": "pnpm --filter e2e test",
+    "typecheck": "pnpm -r typecheck",
+    "check": "biome check --write .",
+    "check:ci": "biome check .",
+    "verify": "pnpm build && pnpm check:ci && pnpm typecheck && pnpm test && pnpm test:e2e"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.4"
+  },
+  "pnpm": {
+    "overrides": {
+      "@hfe/core": "link:../formula-builder/packages/core"
+    }
+  }
+}

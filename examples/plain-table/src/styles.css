@@ -1,0 +1,166 @@
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#f7f8fa, #15161a);
+  --fg: light-dark(#1c1d20, #e6e6e6);
+  --muted: light-dark(#6b7280, #9ca3af);
+  --panel: light-dark(#ffffff, #1e1f22);
+  --border: light-dark(#e2e4ea, #2f3137);
+  --accent: light-dark(#0b66ff, #6aa9ff);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: ui-sans-serif, system-ui, sans-serif;
+}
+
+.app {
+  height: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-height: 0;
+}
+
+.app h1 {
+  flex: 0 0 auto;
+  margin: 0;
+}
+
+.app__hint {
+  flex: 0 0 auto;
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+.app__hint kbd {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 11px;
+  padding: 1px 5px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--panel);
+  color: var(--fg);
+}
+
+.grid-wrap {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  max-width: 100%;
+  overflow: hidden;
+  --selection-accent: light-dark(#1a73e8, #8ab4f8);
+  --hfe-formula-bar-input-focus-ring: var(--selection-accent);
+}
+.grid-scroll {
+  --sheet-font-size: 14px;
+  overflow: auto;
+  max-width: 100%;
+  flex: 1;
+  min-height: 0;
+}
+.plain-table {
+  border-collapse: collapse;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: var(--sheet-font-size);
+  width: 100%;
+}
+.plain-table th,
+.plain-table td {
+  border: 1px solid light-dark(#e2e4ea, #2f3137);
+  padding: 4px 8px;
+  min-width: 56px;
+  text-align: left;
+  user-select: none;
+  color: light-dark(#1c1d20, #e6e6e6);
+  background: light-dark(#ffffff, #1e1f22);
+}
+.plain-table thead th,
+.plain-table__rowhead {
+  background: light-dark(#f1f3f7, #25272c);
+  color: light-dark(#6b7280, #9ca3af);
+}
+.plain-table__rowhead {
+  text-align: right;
+}
+.hfe-ref-mode td:hover {
+  background: light-dark(#eef2f8, #2f333b);
+}
+
+.sheet-table__cell--hidden {
+  color: transparent;
+}
+.sheet-table__cell--in-range {
+  --range-edge-top: 0 0 transparent;
+  --range-edge-bottom: 0 0 transparent;
+  --range-edge-left: 0 0 transparent;
+  --range-edge-right: 0 0 transparent;
+  box-shadow: var(--range-edge-top), var(--range-edge-bottom), var(--range-edge-left),
+    var(--range-edge-right);
+  background: light-dark(rgba(26, 115, 232, 0.08), rgba(138, 180, 248, 0.12)) !important;
+}
+.sheet-table__cell--range-top {
+  --range-edge-top: inset 0 1px 0 0 var(--selection-accent);
+}
+.sheet-table__cell--range-bottom {
+  --range-edge-bottom: inset 0 -1px 0 0 var(--selection-accent);
+}
+.sheet-table__cell--range-left {
+  --range-edge-left: inset 1px 0 0 0 var(--selection-accent);
+}
+.sheet-table__cell--range-right {
+  --range-edge-right: inset -1px 0 0 0 var(--selection-accent);
+}
+.plain-table td:focus,
+.plain-table td:focus-visible {
+  outline: none;
+}
+.sheet-table__cell--selected {
+  box-shadow: inset 0 0 0 1px var(--selection-accent);
+  background: light-dark(#ffffff, #1e1f22) !important;
+}
+.sheet-overlay .hfe-editor {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  min-height: 100%;
+  border-radius: 0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: var(--sheet-font-size);
+  line-height: 1.4;
+  color: light-dark(#1c1d20, #e6e6e6);
+  background: light-dark(#ffffff, #1e1f22);
+  caret-color: light-dark(#0b66ff, #6aa9ff);
+  outline: none;
+}
+.sheet-overlay .hfe-editor--focused {
+  outline: none;
+}
+.sheet-overlay .hfe-editor__input,
+.sheet-overlay .hfe-overlay {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: var(--sheet-font-size);
+  line-height: normal;
+  padding: 4px 8px;
+}
+.grid-wrap .formula-bar-host {
+  flex: 0 0 auto;
+  margin-bottom: 8px;
+}
