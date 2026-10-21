@@ -12,7 +12,7 @@ import type {
   RangeRect,
   RefSelectionColorResolver,
   Unsubscribe,
-} from "@hfe/core";
+} from "hyperformula-ui";
 import {
   DomRangePicker,
   EPHEMERAL_COLOR,
@@ -23,7 +23,7 @@ import {
   formatRef,
   groupCellsIntoRuns,
   normalizeRange,
-} from "@hfe/core";
+} from "hyperformula-ui";
 import {
   CELL_SELECTOR,
   HEADER_CELL_SELECTOR,

@@ -26,8 +26,8 @@ vi.mock("../../src/adapter/tanStackTableAdapter", () => ({
   })),
 }));
 
-vi.mock("@hfe/core", async (importOriginal) => {
-  const mod = await importOriginal<typeof import("@hfe/core")>();
+vi.mock("hyperformula-ui", async (importOriginal) => {
+  const mod = await importOriginal<typeof import("hyperformula-ui")>();
 
   return {
     ...mod,
@@ -42,7 +42,7 @@ vi.mock("@hfe/core", async (importOriginal) => {
   };
 });
 
-import { FormulaBuilder } from "@hfe/core";
+import { FormulaBuilder } from "hyperformula-ui";
 import type { HyperFormulaForTanStack } from "../../src/adapter/tanStackTableAdapter";
 import { TanStackTableAdapter } from "../../src/adapter/tanStackTableAdapter";
 import type {

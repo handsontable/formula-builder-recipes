@@ -1,5 +1,5 @@
-import type { CellAddress, CellRange, GridGeometry, RangeRect } from "@hfe/core";
-import { ListenerSet } from "@hfe/core";
+import type { CellAddress, CellRange, GridGeometry, RangeRect } from "hyperformula-ui";
+import { ListenerSet } from "hyperformula-ui";
 import type { CoordinateMapper, GeometrySnapshot, GridStateReader } from "./bridge";
 import { pointToCell, visualRangeRect } from "./bridge";
 

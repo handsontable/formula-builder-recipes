@@ -1,6 +1,6 @@
-import { indexToColLetters } from "@hfe/core";
 import { ThemeProvider, createTheme, useTheme } from "@mui/material/styles";
 import { DataGrid, type GridCellParams, type GridColDef, useGridApiRef } from "@mui/x-data-grid";
+import { indexToColLetters } from "hyperformula-ui";
 import type { CSSProperties, JSX, ReactElement } from "react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { FormulaBar } from "./components";

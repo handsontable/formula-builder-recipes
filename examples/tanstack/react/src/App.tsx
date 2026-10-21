@@ -16,11 +16,11 @@ import {
   verticalListSortingStrategy,
 } from "@dnd-kit/sortable";
 import { CSS } from "@dnd-kit/utilities";
-import { indexToColLetters } from "@hfe/core";
 import type { ColumnPinningState, RowPinningState } from "@tanstack/react-table";
 import { getCoreRowModel, useReactTable } from "@tanstack/react-table";
 import { useVirtualizer } from "@tanstack/react-virtual";
 import type { HyperFormula } from "hyperformula";
+import { indexToColLetters } from "hyperformula-ui";
 import type { CSSProperties, ReactElement, ReactNode } from "react";
 import { useCallback, useMemo, useRef, useState } from "react";
 import { STACKING_ORDER } from "./adapter/dom";

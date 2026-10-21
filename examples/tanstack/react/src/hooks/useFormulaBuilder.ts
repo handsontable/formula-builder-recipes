@@ -7,7 +7,7 @@ import {
   cellErrorMessage,
   formatCellValue,
   resolveEditStartKey,
-} from "@hfe/core";
+} from "hyperformula-ui";
 import type { KeyboardEvent, MouseEvent } from "react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { HyperFormulaForTanStack } from "../adapter/tanStackTableAdapter";

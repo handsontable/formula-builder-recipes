@@ -1,4 +1,4 @@
-import type { FormulaBuilder } from "@hfe/core";
+import type { FormulaBuilder } from "hyperformula-ui";
 import { useCallback } from "react";
 
 export interface AttachMethods {

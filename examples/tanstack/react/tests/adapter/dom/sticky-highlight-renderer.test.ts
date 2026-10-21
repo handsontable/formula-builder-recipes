@@ -1,4 +1,4 @@
-import type { CellRange, CellRun } from "@hfe/core";
+import type { CellRange, CellRun } from "hyperformula-ui";
 import { describe, expect, it } from "vitest";
 import { StickyHighlightRenderer } from "../../../src/adapter/dom/stickyHighlightRenderer";
 import { STACKING_ORDER } from "../../../src/adapter/dom/zIndexes";

@@ -1,4 +1,10 @@
-import type { CellAddress, CellRange, Direction, GridSelection, Unsubscribe } from "@hfe/core";
+import type {
+  CellAddress,
+  CellRange,
+  Direction,
+  GridSelection,
+  Unsubscribe,
+} from "hyperformula-ui";
 
 export interface PlainTableHost {
   getActiveCell(): CellAddress | null;

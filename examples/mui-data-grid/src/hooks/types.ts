@@ -4,7 +4,7 @@ import type {
   PopupHostOption,
   PopupsOptions,
   SuggestionsOptions,
-} from "@hfe/core";
+} from "hyperformula-ui";
 import type { MuiDataGridAdapter } from "../adapter/muiDataGridAdapter";
 import type {
   HyperFormulaForMui,

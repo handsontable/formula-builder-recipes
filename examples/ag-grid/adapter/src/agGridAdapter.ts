@@ -1,3 +1,4 @@
+import type { CellFocusedEvent, GridApi, IRowNode } from "ag-grid-community";
 import type {
   CellAddress,
   CellPickListener,
@@ -14,7 +15,7 @@ import type {
   RangePickListener,
   RefSelectionColorResolver,
   Unsubscribe,
-} from "@hfe/core";
+} from "hyperformula-ui";
 import {
   EPHEMERAL_COLOR,
   EventManager,
@@ -27,8 +28,7 @@ import {
   parseCellInput,
   readCellText,
   stepCell,
-} from "@hfe/core";
-import type { CellFocusedEvent, GridApi, IRowNode } from "ag-grid-community";
+} from "hyperformula-ui";
 import {
   CELL_SELECTOR,
   COL_ID_ATTR,

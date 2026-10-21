@@ -13,10 +13,5 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^1.9.4"
-  },
-  "pnpm": {
-    "overrides": {
-      "@hfe/core": "link:../formula-builder/packages/core"
-    }
   }
 }

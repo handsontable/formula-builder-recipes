@@ -1,6 +1,6 @@
-import type { HeaderPick } from "@hfe/core";
 import type { IRowNode } from "ag-grid-community";
 import type { HyperFormula } from "hyperformula";
+import type { HeaderPick } from "hyperformula-ui";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { AgGridAdapter, defaultHfRowOfNode } from "../src/agGridAdapter";
 import { createFormulaCellEditor } from "../src/formulaCellEditor";

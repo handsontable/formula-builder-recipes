@@ -1,10 +1,3 @@
-import {
-  FormulaBuilder,
-  type LayoutDirection,
-  type PopupsOptions,
-  formatCellValue,
-  indexToColLetters,
-} from "@hfe/core";
 import type {
   ColDef,
   ColGroupDef,
@@ -18,6 +11,13 @@ import type {
   ValueFormatterParams,
   ValueGetterParams,
 } from "ag-grid-community";
+import {
+  FormulaBuilder,
+  type LayoutDirection,
+  type PopupsOptions,
+  formatCellValue,
+  indexToColLetters,
+} from "hyperformula-ui";
 import { AgGridAdapter, defaultHfColForColId } from "./agGridAdapter";
 import { resolveSheetId } from "./bridge";
 import { createFormulaCellEditor } from "./formulaCellEditor";
