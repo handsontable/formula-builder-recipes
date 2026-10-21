@@ -1,5 +1,5 @@
-import { formatCellValue } from "@hfe/core";
 import type { ICellRendererComp, ICellRendererParams } from "ag-grid-community";
+import { formatCellValue } from "hyperformula-ui";
 
 export interface FormulaCellRendererHost {
   resolveHfRow(params: ICellRendererParams): number | null;

@@ -1,4 +1,4 @@
-import { createStyleInjector } from "@hfe/core";
+import { createStyleInjector } from "hyperformula-ui";
 import type { MuiThemeLike } from "../types";
 
 function asCssLength(value: number | string): string {

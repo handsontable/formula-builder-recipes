@@ -1,4 +1,4 @@
-import type { HyperFormulaLike } from "@hfe/core";
+import type { HyperFormulaLike } from "hyperformula-ui";
 
 export function resolveSheetId(
   hyperformula: HyperFormulaLike,

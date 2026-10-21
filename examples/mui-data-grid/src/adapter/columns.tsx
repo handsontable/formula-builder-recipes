@@ -1,4 +1,4 @@
-import { CN, cellErrorMessage, formatCellValue } from "@hfe/core";
+import { CN, cellErrorMessage, formatCellValue } from "hyperformula-ui";
 import { FormulaEditCell } from "../components";
 import type { MuiDataGridAdapter } from "./muiDataGridAdapter";
 import type {

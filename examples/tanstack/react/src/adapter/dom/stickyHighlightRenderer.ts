@@ -1,5 +1,5 @@
-import type { CellRange, CellRun, RangeHighlight } from "@hfe/core";
-import { CN, fillColor } from "@hfe/core";
+import type { CellRange, CellRun, RangeHighlight } from "hyperformula-ui";
+import { CN, fillColor } from "hyperformula-ui";
 import { STACKING_ORDER } from "./zIndexes";
 
 interface FrozenPieceRect {

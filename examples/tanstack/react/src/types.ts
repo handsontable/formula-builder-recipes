@@ -3,7 +3,7 @@ import type {
   PopupHostOption,
   PopupsOptions,
   SuggestionsOptions,
-} from "@hfe/core";
+} from "hyperformula-ui";
 import type { KeyboardEvent, MouseEvent } from "react";
 
 export interface CellCoords {

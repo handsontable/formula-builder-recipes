@@ -1,4 +1,4 @@
-import { FormulaBuilder } from "@hfe/core";
+import { FormulaBuilder } from "hyperformula-ui";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { PlainTableAdapter } from "../src/adapter";
 import type { PlainTableHost } from "../src/adapter";

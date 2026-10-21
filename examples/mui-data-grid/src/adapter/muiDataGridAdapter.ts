@@ -18,7 +18,7 @@ import {
   formatRef,
   parseCellInput,
   readCellText,
-} from "@hfe/core";
+} from "hyperformula-ui";
 import { CoordinateMapper, type GridStateReader, resolveSheetId } from "./bridge";
 import { EditSessionController } from "./editSession";
 import { RefPickController } from "./refPick";

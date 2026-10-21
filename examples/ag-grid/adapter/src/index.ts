@@ -1,4 +1,4 @@
-export { indexToColLetters as columnLetter } from "@hfe/core";
+export { indexToColLetters as columnLetter } from "hyperformula-ui";
 export { AgGridAdapter, defaultHfColForColId, defaultHfRowOfNode } from "./agGridAdapter";
 export type { FormulaEditorHost } from "./formulaCellEditor";
 export { createFormulaCellEditor } from "./formulaCellEditor";

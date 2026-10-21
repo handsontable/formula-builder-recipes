@@ -1,4 +1,4 @@
-import { FormulaBuilder } from "@hfe/core";
+import { FormulaBuilder } from "hyperformula-ui";
 import { useEffect, useReducer, useRef } from "react";
 import { GridStateReader, resolveSheetId } from "../adapter/bridge";
 import { deepEqual } from "../adapter/equality";

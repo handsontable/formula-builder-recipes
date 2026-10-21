@@ -1,5 +1,5 @@
-import type { CellAddress } from "@hfe/core";
 import { HyperFormula } from "hyperformula";
+import type { CellAddress } from "hyperformula-ui";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import type { HyperFormulaForTanStack } from "../src/adapter/tanStackTableAdapter";
 import { TanStackTableAdapter } from "../src/adapter/tanStackTableAdapter";

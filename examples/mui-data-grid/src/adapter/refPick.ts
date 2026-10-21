@@ -10,7 +10,7 @@ import type {
   RangePickListener,
   RefSelectionColorResolver,
   Unsubscribe,
-} from "@hfe/core";
+} from "hyperformula-ui";
 import {
   CN,
   EPHEMERAL_COLOR,
@@ -20,7 +20,7 @@ import {
   RangeDragTracker,
   armTrailingClickSwallow,
   expandHeaderSpan,
-} from "@hfe/core";
+} from "hyperformula-ui";
 import { asColumnHeaderParams, asGridCellParams, asMouseLikeEvent } from "./gridEventGuards";
 import type { MuiCellId } from "./types";
 

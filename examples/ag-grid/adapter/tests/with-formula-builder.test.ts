@@ -1,4 +1,4 @@
-import { type FormulaBuilder, formatCellValue } from "@hfe/core";
+import { type FormulaBuilder, formatCellValue } from "hyperformula-ui";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import type { AgGridAdapter } from "../src/agGridAdapter";
 import { withFormulaBuilder } from "../src/withFormulaBuilder";
@@ -6,8 +6,8 @@ import { buildEngine, makeFakeGridApi } from "./helpers";
 
 let shouldThrowOnBuild = false;
 
-vi.mock("@hfe/core", async (importOriginal) => {
-  const actual = await importOriginal<typeof import("@hfe/core")>();
+vi.mock("hyperformula-ui", async (importOriginal) => {
+  const actual = await importOriginal<typeof import("hyperformula-ui")>();
 
   return {
     ...actual,

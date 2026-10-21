@@ -1,5 +1,5 @@
-import type { CellAddress, Unsubscribe } from "@hfe/core";
-import { ListenerSet } from "@hfe/core";
+import type { CellAddress, Unsubscribe } from "hyperformula-ui";
+import { ListenerSet } from "hyperformula-ui";
 import type { MuiCellId } from "./types";
 
 const EDIT_HIDDEN_CLASS = "hfe-mui-edit-hidden";

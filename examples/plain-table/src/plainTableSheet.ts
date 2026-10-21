@@ -17,7 +17,7 @@ import {
   resolveEditStartKey,
   setCellError,
   stepCell,
-} from "@hfe/core";
+} from "hyperformula-ui";
 import { PlainTableAdapter, type PlainTableHost } from "./adapter";
 
 const ARROW_DIRECTIONS: Record<string, Direction> = {

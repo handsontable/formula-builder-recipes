@@ -1,5 +1,4 @@
 import "./styles.css";
-import { FormulaBuilder, formatCellValue } from "@hfe/core";
 import {
   AllCommunityModule,
   type ColDef,
@@ -8,6 +7,7 @@ import {
   createGrid,
   themeQuartz,
 } from "ag-grid-community";
+import { FormulaBuilder, formatCellValue } from "hyperformula-ui";
 import {
   AgGridAdapter,
   type FormulaCellRendererHost,

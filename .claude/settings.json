@@ -20,9 +20,7 @@
       "Bash(git checkout -b *)",
       "Bash(git checkout *)",
       "Bash(git branch*)",
-      "Bash(git stash*)",
-      "mcp__clickup__clickup_search",
-      "mcp__clickup__clickup_get_task"
+      "Bash(git stash*)"
     ]
   },
   "hooks": {
@@ -32,15 +30,10 @@
         "hooks": [
           {
             "type": "command",
-            "command": "command -v pipx >/dev/null 2>&1 && pipx run code-review-graph==2.3.2 update --skip-flows || true"
-          },
-          {
-            "type": "command",
             "command": "f=$(jq -r '.tool_input.file_path // empty'); [ -n \"$f\" ] && npx biome check --write --no-errors-on-unmatched --files-ignore-unknown=true \"$f\" >/dev/null 2>&1 || true"
           }
         ]
       }
     ]
-  },
-  "enabledMcpjsonServers": ["clickup", "code-review-graph", "chrome-devtools-mcp", "figma"]
+  }
 }

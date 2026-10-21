@@ -1,5 +1,5 @@
-import type { HyperFormulaLike } from "@hfe/core";
 import type { GridApi, IRowNode } from "ag-grid-community";
+import type { HyperFormulaLike } from "hyperformula-ui";
 
 export interface HyperFormulaForAg extends HyperFormulaLike {
   getCellValue(addr: { sheet: number; row: number; col: number }): unknown;

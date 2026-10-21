@@ -1,4 +1,4 @@
-import type { CellRange, RangeRect } from "@hfe/core";
+import type { CellRange, RangeRect } from "hyperformula-ui";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { TanStackDomAdapter, getDataCells } from "../../../src/adapter/dom/tanStackDomAdapter";
 

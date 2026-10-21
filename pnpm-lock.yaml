@@ -4,9 +4,6 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
-overrides:
-  '@hfe/core': link:../formula-builder/packages/core
-
 importers:
 
   .:
@@ -29,12 +26,12 @@ importers:
 
   examples/ag-grid/adapter:
     dependencies:
-      '@hfe/core':
-        specifier: link:../../../../formula-builder/packages/core
-        version: link:../../../../formula-builder/packages/core
       ag-grid-community:
         specifier: ^36.1.0
         version: 36.1.0
+      hyperformula-ui:
+        specifier: ^0.3.5
+        version: 0.3.5(hyperformula@3.4.0)
     devDependencies:
       happy-dom:
         specifier: ^15.11.0
@@ -63,9 +60,6 @@ importers:
       '@angular/platform-browser':
         specifier: ^20.0.0
         version: 20.3.27(@angular/common@20.3.27(@angular/core@20.3.27(@angular/compiler@20.3.27)(rxjs@7.8.2)(zone.js@0.15.1))(rxjs@7.8.2))(@angular/core@20.3.27(@angular/compiler@20.3.27)(rxjs@7.8.2)(zone.js@0.15.1))
-      '@hfe/core':
-        specifier: link:../../../../formula-builder/packages/core
-        version: link:../../../../formula-builder/packages/core
       ag-grid-angular:
         specifier: ^36.0.1
         version: 36.1.0(@angular/common@20.3.27(@angular/core@20.3.27(@angular/compiler@20.3.27)(rxjs@7.8.2)(zone.js@0.15.1))(rxjs@7.8.2))(@angular/core@20.3.27(@angular/compiler@20.3.27)(rxjs@7.8.2)(zone.js@0.15.1))
@@ -75,6 +69,9 @@ importers:
       hyperformula:
         specifier: ^3.4.0
         version: 3.4.0
+      hyperformula-ui:
+        specifier: ^0.3.5
+        version: 0.3.5(hyperformula@3.4.0)
       rxjs:
         specifier: ^7.8.1
         version: 7.8.2
@@ -100,15 +97,15 @@ importers:
 
   examples/ag-grid/js:
     dependencies:
-      '@hfe/core':
-        specifier: link:../../../../formula-builder/packages/core
-        version: link:../../../../formula-builder/packages/core
       ag-grid-community:
         specifier: ^36.1.0
         version: 36.1.0
       hyperformula:
         specifier: ^3.4.0
         version: 3.4.0
+      hyperformula-ui:
+        specifier: ^0.3.5
+        version: 0.3.5(hyperformula@3.4.0)
     devDependencies:
       typescript:
         specifier: ^5.6.3
@@ -119,9 +116,6 @@ importers:
 
   examples/ag-grid/react:
     dependencies:
-      '@hfe/core':
-        specifier: link:../../../../formula-builder/packages/core
-        version: link:../../../../formula-builder/packages/core
       ag-grid-community:
         specifier: ^36.1.0
         version: 36.1.0
@@ -131,6 +125,9 @@ importers:
       hyperformula:
         specifier: ^3.4.0
         version: 3.4.0
+      hyperformula-ui:
+        specifier: ^0.3.5
+        version: 0.3.5(hyperformula@3.4.0)
       react:
         specifier: ^18.3.1
         version: 18.3.1
@@ -156,9 +153,6 @@ importers:
 
   examples/ag-grid/vue:
     dependencies:
-      '@hfe/core':
-        specifier: link:../../../../formula-builder/packages/core
-        version: link:../../../../formula-builder/packages/core
       ag-grid-community:
         specifier: ^36.1.0
         version: 36.1.0
@@ -168,6 +162,9 @@ importers:
       hyperformula:
         specifier: ^3.4.0
         version: 3.4.0
+      hyperformula-ui:
+        specifier: ^0.3.5
+        version: 0.3.5(hyperformula@3.4.0)
       vue:
         specifier: ^3.5.13
         version: 3.5.41(typescript@5.9.3)
@@ -193,9 +190,6 @@ importers:
       '@emotion/styled':
         specifier: ^11.13.0
         version: 11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@18.3.1))(@types/react@18.3.31)(react@18.3.1)
-      '@hfe/core':
-        specifier: link:../../../formula-builder/packages/core
-        version: link:../../../formula-builder/packages/core
       '@mui/material':
         specifier: ^7.0.0
         version: 7.3.11(@emotion/react@11.14.0(@types/react@18.3.31)(react@18.3.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.31)(react@18.3.1))(@types/react@18.3.31)(react@18.3.1))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -205,6 +199,9 @@ importers:
       hyperformula:
         specifier: ^3.4.0
         version: 3.4.0
+      hyperformula-ui:
+        specifier: ^0.3.5
+        version: 0.3.5(hyperformula@3.4.0)
       react:
         specifier: ^18.3.1
         version: 18.3.1
@@ -236,12 +233,12 @@ importers:
 
   examples/plain-table:
     dependencies:
-      '@hfe/core':
-        specifier: link:../../../formula-builder/packages/core
-        version: link:../../../formula-builder/packages/core
       hyperformula:
         specifier: ^3.4.0
         version: 3.4.0
+      hyperformula-ui:
+        specifier: ^0.3.5
+        version: 0.3.5(hyperformula@3.4.0)
     devDependencies:
       happy-dom:
         specifier: ^15.11.0
@@ -267,9 +264,6 @@ importers:
       '@dnd-kit/utilities':
         specifier: ^3.2.2
         version: 3.2.2(react@18.3.1)
-      '@hfe/core':
-        specifier: link:../../../../formula-builder/packages/core
-        version: link:../../../../formula-builder/packages/core
       '@tanstack/react-table':
         specifier: ^8.20.5
         version: 8.21.3(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -279,6 +273,9 @@ importers:
       hyperformula:
         specifier: ^3.4.0
         version: 3.4.0
+      hyperformula-ui:
+        specifier: ^0.3.5
+        version: 0.3.5(hyperformula@3.4.0)
       react:
         specifier: ^18.3.1
         version: 18.3.1
@@ -2688,6 +2685,14 @@ packages:
   https-proxy-agent@7.0.6:
     resolution: {integrity: sha512-vK9P5/iUfdl95AI+JVyUuIcVtd4ofvtrOr3HNtM2yxC9bnMbEdp3x01OhQNnjb8IJYi38VlTE3mBXwcfvywuSw==}
     engines: {node: '>= 14'}
+
+  hyperformula-ui@0.3.5:
+    resolution: {integrity: sha512-g6cG+MRke00pBvvRdlLDOQWE9as5hC5H8W7fJ/qHGn8iaZar9nro41RH5FAXwSknuyFG8B8xol05FEjhygP0Ew==}
+    peerDependencies:
+      hyperformula: ^3.0.0
+    peerDependenciesMeta:
+      hyperformula:
+        optional: true
 
   hyperformula@3.4.0:
     resolution: {integrity: sha512-w1N11JWfdHedHpNoSgYBd3Mz7e1yr1BEQ+g4GFJbLv+qlYVXyC4I8xy1mSwj13FhcoDBGNU5yxPCdXB6vwaYaA==}
@@ -6004,6 +6009,10 @@ snapshots:
       debug: 4.4.3
     transitivePeerDependencies:
       - supports-color
+
+  hyperformula-ui@0.3.5(hyperformula@3.4.0):
+    optionalDependencies:
+      hyperformula: 3.4.0
 
   hyperformula@3.4.0:
     dependencies:

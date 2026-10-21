@@ -1,5 +1,5 @@
-import type { CellAddress, Direction, GridSize } from "@hfe/core";
-import { findDataEdge, stepCell as stepVisualCell } from "@hfe/core";
+import type { CellAddress, Direction, GridSize } from "hyperformula-ui";
+import { findDataEdge, stepCell as stepVisualCell } from "hyperformula-ui";
 import type { MuiCellId, MuiRowId, VisualCell } from "../types";
 import { buildColMaps } from "./colMapping";
 import type { GridStateReader } from "./gridStateReader";

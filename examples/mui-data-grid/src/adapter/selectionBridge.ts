@@ -1,5 +1,5 @@
-import type { CellAddress, CellRange, GridSelection, Unsubscribe } from "@hfe/core";
-import { ListenerSet, normalizeRange } from "@hfe/core";
+import type { CellAddress, CellRange, GridSelection, Unsubscribe } from "hyperformula-ui";
+import { ListenerSet, normalizeRange } from "hyperformula-ui";
 import type { CoordinateMapper } from "./bridge";
 import { asGridCellParams } from "./gridEventGuards";
 import type { MuiCellId, MuiGridSelection, MuiSelectionController } from "./types";

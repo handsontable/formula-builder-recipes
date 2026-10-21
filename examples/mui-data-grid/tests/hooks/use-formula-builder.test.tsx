@@ -27,8 +27,8 @@ vi.mock("../../src/adapter/muiDataGridAdapter", async (importOriginal) => {
   };
 });
 
-vi.mock("@hfe/core", async (importOriginal) => {
-  const mod = await importOriginal<typeof import("@hfe/core")>();
+vi.mock("hyperformula-ui", async (importOriginal) => {
+  const mod = await importOriginal<typeof import("hyperformula-ui")>();
 
   return {
     ...mod,
@@ -50,7 +50,7 @@ vi.mock("@hfe/core", async (importOriginal) => {
   };
 });
 
-import { FormulaBuilder } from "@hfe/core";
+import { FormulaBuilder } from "hyperformula-ui";
 import { MuiDataGridAdapter } from "../../src/adapter/muiDataGridAdapter";
 import { MUI_THEME_CLASS } from "../../src/adapter/styles/themeTokens";
 import type { HyperFormulaForMui, MuiApiRef, MuiThemeLike } from "../../src/adapter/types";

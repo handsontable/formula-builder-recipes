@@ -13,7 +13,7 @@ import type {
   RangeRect,
   RefSelectionColorResolver,
   Unsubscribe,
-} from "@hfe/core";
+} from "hyperformula-ui";
 import {
   DomRangePicker,
   EPHEMERAL_COLOR,
@@ -24,7 +24,7 @@ import {
   formatRef,
   groupCellsIntoRuns,
   normalizeRange,
-} from "@hfe/core";
+} from "hyperformula-ui";
 import { hostOrigin } from "./hostOrigin";
 import { StickyHighlightRenderer } from "./stickyHighlightRenderer";
 import { STACKING_ORDER } from "./zIndexes";

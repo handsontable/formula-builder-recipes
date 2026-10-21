@@ -2,8 +2,8 @@ import { act, createElement, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
-vi.mock("@hfe/core", async (importOriginal) => {
-  const mod = await importOriginal<typeof import("@hfe/core")>();
+vi.mock("hyperformula-ui", async (importOriginal) => {
+  const mod = await importOriginal<typeof import("hyperformula-ui")>();
 
   return {
     ...mod,
@@ -15,8 +15,8 @@ vi.mock("@hfe/core", async (importOriginal) => {
   };
 });
 
-import type { FormulaBuilder } from "@hfe/core";
-import { FormulaBuilder as MockedFormulaBuilder } from "@hfe/core";
+import type { FormulaBuilder } from "hyperformula-ui";
+import { FormulaBuilder as MockedFormulaBuilder } from "hyperformula-ui";
 import { FormulaBar } from "../../src/components/formulaBar";
 import type { BuilderSource } from "../../src/components/types";
 

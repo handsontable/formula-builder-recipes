@@ -1,4 +1,4 @@
-import type { HyperFormulaLike, Unsubscribe } from "@hfe/core";
+import type { HyperFormulaLike, Unsubscribe } from "hyperformula-ui";
 import type { ReactNode } from "react";
 import type { GridStateReader } from "./bridge/gridStateReader";
 

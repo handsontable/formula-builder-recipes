@@ -22,7 +22,7 @@ import {
   findDataEdge,
   stepCell,
   unionRectRelativeTo,
-} from "@hfe/core";
+} from "hyperformula-ui";
 import type { PlainTableAdapterOptions, PlainTableHost } from "./types";
 
 export class PlainTableAdapter extends NullAdapter {

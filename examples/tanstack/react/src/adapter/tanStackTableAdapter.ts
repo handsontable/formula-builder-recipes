@@ -15,7 +15,7 @@ import type {
   RangePickListener,
   RefSelectionColorResolver,
   Unsubscribe,
-} from "@hfe/core";
+} from "hyperformula-ui";
 import {
   EventManager,
   ListenerSet,
@@ -25,7 +25,7 @@ import {
   parseCellInput,
   readCellText,
   stepCell,
-} from "@hfe/core";
+} from "hyperformula-ui";
 import { resolveSheetId } from "../bridge";
 import type { CellCoords } from "../types";
 import type { FrozenPredicate } from "./dom";

@@ -1,39 +1,56 @@
-# formula-builder-recipes
+<br>
+<p align="center">
+  <a href="https://hyperformula.handsontable.com/">
+    <img src="https://raw.githubusercontent.com/handsontable/hyperformula/master/github-hf-logo-blue.svg" width="350" height="71" alt="HyperFormula"/>
+  </a>
+</p>
 
-Worked examples ("recipes") of FormulaBuilder grid adapters, plus Claude skills that
-help you — or your coding agent — build an adapter for your own grid.
+<p align="center">
+  <strong>FormulaBuilder adapter recipes: add a formula editor to any data grid</strong>
+</p>
+
+<p align="center">
+  <a href="https://npmjs.com/package/hyperformula"><img src="https://img.shields.io/npm/v/hyperformula.svg?label=hyperformula" alt="hyperformula on npm"></a>
+  <a href="https://npmjs.com/package/hyperformula-ui"><img src="https://img.shields.io/npm/v/hyperformula-ui.svg?label=hyperformula-ui" alt="hyperformula-ui on npm"></a>
+</p>
+
+---
+
+Worked recipes for connecting FormulaBuilder, the [HyperFormula](https://hyperformula.handsontable.com/) formula editor, to popular data grids. Each recipe is a small working app with an adapter you can copy into your own project. The repo also includes agent skills that help you or your coding agent write an adapter for a grid that isn't covered here.
+
+## What's inside
+
+| Recipe | Grid | Framework |
+| --- | --- | --- |
+| [`plain-table`](examples/plain-table) | HTML `<table>`, the minimal reference | vanilla TS |
+| [`tanstack/react`](examples/tanstack/react) | TanStack Table | React |
+| [`mui-data-grid`](examples/mui-data-grid) | MUI X Data Grid | React |
+| [`ag-grid/{js,react,vue,angular}`](examples/ag-grid) | AG Grid, one shared adapter | JS, React, Vue, Angular |
+
+- Each recipe is a self-contained app. Its adapter lives in `src/adapter/` and can be copied into your app as is.
+- [`e2e/`](e2e) is a black-box conformance suite of 36 scenarios that every recipe passes.
+- [`.agents/skills/`](.agents/skills) holds adapter-authoring guidance for agents: a feature inventory, the page contract, gotchas learned the hard way, and a docs-regeneration skill.
+
+Using Handsontable? It ships FormulaBuilder as a built-in plugin, so you don't need an adapter.
+
+## Build an adapter for your own grid
+
+Open this repo in your coding agent and ask it to build an adapter for your grid. The [`adapter-authoring`](.agents/skills/adapter-authoring/SKILL.md) skill drives the workflow.
+
+To work by hand, read these in order:
+
+1. [`features.md`](.agents/skills/adapter-authoring/references/features.md): what to build.
+2. [`page-contract.md`](.agents/skills/adapter-authoring/references/page-contract.md): how the suite verifies it.
+3. The page contract's copy-out section: how to run the conformance suite in your app (three files and one descriptor).
+
+## Installation and usage
+
+```bash
+pnpm install
+pnpm --filter plain-table-example dev   # run one recipe
+pnpm verify                             # build + lint + typecheck + unit + e2e
+```
 
 ## Support policy
 
-Recipes are examples, not supported products. Copy them into your app and adapt
-freely; there is no semver contract on example code. The quality bar every example
-meets: the shared black-box conformance suite (36 scenarios) passes, and the demo is
-feature-faithful to the adapter it showcases.
-
-## What's here
-
-- `examples/<grid>[/<framework>]` — one self-contained app per recipe:
-  `plain-table` (the minimal reference), `tanstack/react`, `mui-data-grid`, and
-  `ag-grid/{js,react,vue,angular}` sharing one framework-agnostic adapter.
-  Adapter code lives inside each example under `src/adapter/`, cleanly separable.
-- `e2e/` — the conformance suite every example page must pass.
-- `.claude/skills/` — adapter-authoring guidance for agents: feature inventory,
-  page contract, hard-won gotchas, and a doc-regeneration skill.
-
-## Building an adapter for your own grid
-
-Start a Claude session in this repo and ask it to build an adapter for your grid —
-the `adapter-authoring` skill drives the workflow. Working by hand instead: read
-`.claude/skills/adapter-authoring/references/features.md` (what to build),
-`references/page-contract.md` (how the suite verifies it), and copy the conformance
-suite into your app per the page contract's copy-out section (three files + one
-descriptor literal).
-
-## Running
-
-`pnpm install`, then `pnpm --filter <example> dev` for one demo, `pnpm verify` for
-the full gate (build + lint + typecheck + unit + e2e).
-
-TODO(publish): `@hfe/core` currently resolves via a local `link:` override in the
-root package.json. Before this repo goes public it must come from the npm registry —
-examples already declare real semver ranges, only the override goes.
+Recipes are examples, not supported products. Copy them into your app and change them freely; example code has no semver contract. Every recipe passes the conformance suite and matches the feature set of the adapter it shows.
