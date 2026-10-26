@@ -1,6 +1,7 @@
 {
   "name": "e2e",
   "private": true,
+  "license": "MIT",
   "version": "0.0.0",
   "type": "module",
   "scripts": { "test": "playwright test", "typecheck": "tsc -p tsconfig.json --noEmit" },

@@ -1,6 +1,7 @@
 {
   "name": "ag-grid-angular-example",
   "private": true,
+  "license": "MIT",
   "version": "0.0.0",
   "scripts": {
     "dev": "ng serve --port 5180",
