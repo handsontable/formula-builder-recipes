@@ -15,8 +15,8 @@ Open http://localhost:5173/. Double-click a cell to edit it inline; type a formu
 
 ## Structure
 
-- `src/adapter/` — `PlainTableAdapter` (copy of `@hfe/plain-table-adapter`, inlined so this
-  example stays copy-paste self-contained).
+- `src/adapter/` — `PlainTableAdapter`, the adapter for a plain `<table>`. It lives inside the
+  example, so the example stays copy-paste self-contained.
 - `src/plainTableSheet.ts` — wires the adapter, selection, and `FormulaBuilder` together.
 - `src/data.ts` — sample dataset + HyperFormula engine setup.
 - `src/main.ts` — entry point.

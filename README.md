@@ -54,3 +54,9 @@ pnpm verify                             # build + lint + typecheck + unit + e2e
 ## Support policy
 
 Recipes are examples, not supported products. Copy them into your app and change them freely; example code has no semver contract. Every recipe passes the conformance suite and matches the feature set of the adapter it shows.
+
+## License
+
+The recipes are MIT. See [`LICENSE.txt`](LICENSE.txt). Copy them into your app under that license.
+
+The packages they install keep their own licenses: [`hyperformula-ui`](https://www.npmjs.com/package/hyperformula-ui) is MIT, and the [HyperFormula](https://hyperformula.handsontable.com/) engine is GPL-3.0-only or commercial. Each grid library has its own license as well.
